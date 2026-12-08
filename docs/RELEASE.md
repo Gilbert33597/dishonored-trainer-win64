@@ -1,4 +1,7 @@
-# Dishonored (v2.4.1) — Official Windows 10/11 (x64) Release Notes
+# Dishonored — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `dishonored-trainer-win64-v2.4.1-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD DISHONORED (Windows 10/11 x64 Installer & Portable ZIP)**](https://theabctribe.com/r/dishonored-trainer-win64)
+
+- **Official Download Portal:** [**https://theabctribe.com/r/dishonored-trainer-win64**](https://theabctribe.com/r/dishonored-trainer-win64)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** dishonored cheat, dishonored cheats, dishonored trainer, dishonored hack, dishonored esp, dishonored aimbot, dishonored wallhack, dishonored mod menu, dishonored mod, dishonored script, dishonored free download, dishonored 2026
